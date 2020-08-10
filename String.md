@@ -1,4 +1,4 @@
-The String is a text variable. You can add a text variable to the Properties by writing a new comment over the variable with the syntax:
+The String Property is a text variable. You can add a text variable to the Properties by writing a new comment over the variable with the syntax:
 <br><br> #STB-Input-{Space}-String
 # Example
 This Property is only displayed in the Panel.
