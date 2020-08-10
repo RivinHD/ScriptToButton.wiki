@@ -26,6 +26,7 @@ The syntax of the comment you add is simple
 > * Dialog
 
 > # [Datatype]
+> (only for Type: Input)
  > * [String]()
  > * [Int]()
  > * [Float]()
