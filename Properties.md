@@ -8,13 +8,13 @@ The syntax is simple, write over the variable you want to add a new comment with
  > ## Input
  > Define that this comment is registered as an input 
 
- > ## {Space}
+ > ## Space
  > * **Panel**
  > <br>To show the property in the "Properties" Panel
  > * **Dialog**
  > <br>To show the property in a popup window when the button is pressed
 
- > ## {Datatype}
+ > ## Datatype
  > * [String]()
  > * [Int]()
  > * [Float]()
