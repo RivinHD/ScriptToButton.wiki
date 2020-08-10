@@ -1,1 +1,1 @@
-[Home](https://github.com/RivinHD/ScriptToButton/wiki)
+* [Home](https://github.com/RivinHD/ScriptToButton/wiki)
