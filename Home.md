@@ -1,7 +1,7 @@
 # Installation
 1. Download the Add-on from GitHub as .zip file
 1. Start Blender and navigate to Edit -> Preferences -> Add-ons and click "Install"
-2. Select the Add-on named "ScriptToBotton-master.zip" and import it as .zip file
+2. Select the Add-on named "ScriptToButton-master.zip" and import it as .zip file
 3. Enable the Add-on
 
 # Usage
