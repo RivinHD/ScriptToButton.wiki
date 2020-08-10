@@ -9,9 +9,9 @@ The syntax is simple, put over the variable you want to add a new comment with t
  > Define that this comment is registered as an input 
 
  > ## {Space}
- > * **[Panel]()**
+ > * **Panel**
  > <br>To show the property in the "Properties" Panel
- > * **[Dialog]()**
+ > * **Dialog**
  > <br>To show the property in a popup window when the button is pressed
 
  > ## {Datatype}
