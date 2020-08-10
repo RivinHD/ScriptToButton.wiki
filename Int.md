@@ -1,4 +1,4 @@
-The Int Property is a integer variable. You can add a Int variable to the Properties by writing a new comment over the variable with the syntax:
+The Int Property is a integer variable. You can add a int variable to the Properties by writing a new comment over the variable with the syntax:
 <br><br> **#STB-Input-{Space}-Int**
 # Example
 This Property will be shown in the Panel only
