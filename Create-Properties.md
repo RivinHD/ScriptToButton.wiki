@@ -1,18 +1,20 @@
 > # Properties Syntax
-> The syntax is simple, put over the variable you want to add a new comment with the syntax  **#STB-Input-{Space}-{Datatype}**
-> > ## #STB
+> The syntax is simple, put over the variable you want to add a new comment with the syntax:
+<br><br>  **#STB-Input-{Space}-{Datatype}**
+> <br>
+> >  ## #STB
 > > symbolizes the Add-on name **S**ctip **T**o **B**utton
 >
 > > ## Input
 > > Define that this comment is registered as an input 
 >
-> > ## Space
+> > ## {Space}
 > > * **Panel**
 > > <br>To show the property in the "Properties" Panel
 > > * **Area**
 > > <br>To show the property in a popup window when the button is pressed
 >
-> > ## Datatype
+> > ## {Datatype}
 > > * [String]()
 > > * [Int]()
 > > * [Float]()
