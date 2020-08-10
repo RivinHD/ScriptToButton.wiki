@@ -1,1 +1,1 @@
-Main
+[Home](https://github.com/RivinHD/ScriptToButton/wiki)
