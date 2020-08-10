@@ -1,6 +1,6 @@
 The IntVector Property is a special vector variable. You can add this vector variable to the Properties by writing a new comment over the variable with the syntax:
 <br><br> #STB-Input-{Space}-IntVector
-#IntVector Syntax
+# IntVector Syntax
 The variable must be of the type list or tuple and the elements must be of type int
 The length of the list or tuple must be in range of 1 to 32
 
