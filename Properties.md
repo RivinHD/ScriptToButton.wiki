@@ -16,13 +16,13 @@ The syntax is simple, write over the variable you want to add a new comment with
 
  > ## Datatype
  > * [String](https://github.com/RivinHD/ScriptToButton/wiki/String)
- > * [Int]()
- > * [Float]()
- > * [Bool]()
- > * [Enum]()
- > * [IntVector]()
- > * [FloatVector]()
- > * [BoolVector]()
+ > * [Int](https://github.com/RivinHD/ScriptToButton/wiki/Int)
+ > * [Float](https://github.com/RivinHD/ScriptToButton/wiki/Float)
+ > * [Bool](https://github.com/RivinHD/ScriptToButton/wiki/Bool)
+ > * [Enum](https://github.com/RivinHD/ScriptToButton/wiki/Enum)
+ > * [IntVector](https://github.com/RivinHD/ScriptToButton/wiki/IntVector)
+ > * [FloatVector](https://github.com/RivinHD/ScriptToButton/wiki/FloatVector)
+ > * [BoolVector](https://github.com/RivinHD/ScriptToButton/wiki/BoolVector)
 
  > ## Examples
  > ```python
