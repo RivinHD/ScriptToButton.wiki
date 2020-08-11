@@ -6,7 +6,7 @@ The syntax is simple, write over the variable you want to add a new comment with
  > symbolizes the Add-on name **S**ctip **T**o **B**utton
 
  > ## Input
- > Define that this comment is registered as an input 
+ > Defined that this comment is registered as an input 
 
  > ## Space
  > * **Panel**
