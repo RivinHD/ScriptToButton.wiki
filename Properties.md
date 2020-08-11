@@ -3,10 +3,10 @@ The syntax is simple, write over the variable you want to add a new comment with
 <br><br>  **#STB-Input-{Space}-{Datatype}**
  <br>
  >  ## #STB
- > symbolizes the Add-on name **S**ctip **T**o **B**utton
+ > Symbolizes the Add-on name **S**ctip **T**o **B**utton.
 
  > ## Input
- > Defined that this comment is registered as an input 
+ > Defined that this comment is registered as an input.
 
  > ## Space
  > * **Panel**
