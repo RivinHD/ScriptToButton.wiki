@@ -23,6 +23,7 @@ The syntax is simple, write over the variable you want to add a new comment with
  > * [IntVector](https://github.com/RivinHD/ScriptToButton/wiki/IntVector)
  > * [FloatVector](https://github.com/RivinHD/ScriptToButton/wiki/FloatVector)
  > * [BoolVector](https://github.com/RivinHD/ScriptToButton/wiki/BoolVector)
+ > * [List](https://github.com/RivinHD/ScriptToButton/wiki/List)
 
  > ## Examples
  > ```python
@@ -57,3 +58,7 @@ The syntax is simple, write over the variable you want to add a new comment with
  > #STB-Input-Panel-BoolVector
  > MyBoolVector = [True, False, False, True]
  > ```
+ >```python
+ > #STB-Input-Panel-List
+ > MyList = ['HI', 10, ('select',['select', 'remove', 'move']), True]
+ >```
