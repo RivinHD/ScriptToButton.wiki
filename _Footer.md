@@ -1,1 +1,2 @@
 [Release-Notes](https://github.com/RivinHD/ScriptToButton/releases/tag/v2.0)
+<br> If you have any questions, you can ask them [here](https://github.com/RivinHD/ScriptToButton/issues) and label it with question
