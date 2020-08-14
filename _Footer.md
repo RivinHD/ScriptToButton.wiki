@@ -1,1 +1,1 @@
-Add-on: [ScriptToButton.zip](https://github.com/RivinHD/ScriptToButton/blob/master/ScriptToButton.zip)
+[Release-Notes](https://github.com/RivinHD/ScriptToButton/releases/tag/v2.0)
