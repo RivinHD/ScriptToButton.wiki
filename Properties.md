@@ -15,6 +15,7 @@ The syntax is simple, write over the variable you want to add a new comment with
  > <br>To show the property in a popup window when the button is pressed
 
  > ## Datatype
+ > INFO: changes in Properties don't save the script to the disk 
  > * [String](https://github.com/RivinHD/ScriptToButton/wiki/String)
  > * [Int](https://github.com/RivinHD/ScriptToButton/wiki/Int)
  > * [Float](https://github.com/RivinHD/ScriptToButton/wiki/Float)
