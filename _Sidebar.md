@@ -11,3 +11,4 @@
     * [FloatVector](https://github.com/RivinHD/ScriptToButton/wiki/FloatVector)
     * [BoolVector](https://github.com/RivinHD/ScriptToButton/wiki/BoolVector)
     * [List](https://github.com/RivinHD/ScriptToButton/wiki/List)
+    * [Object](https://github.com/RivinHD/ScriptToButton/wiki/Object)
