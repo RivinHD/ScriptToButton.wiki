@@ -30,7 +30,7 @@ Go to the Sidebar. A tab named "Script To Button" is now available.
 > > <br> Save all buttons to the disk.
 >
 > > #### Load Button
-> > Loads the selected Button into the Texteditor
+> > Loads the selected Button into the Texteditor.
 >
 > > #### Reload
 > > Reload the linked script of the selected button.
