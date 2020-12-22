@@ -23,7 +23,7 @@ The syntax of the comment you add is simple
 
  > ## Type: Input
  > * Panel
-> * Dialog
+ > * Dialog
 
 > # [Datatype]
 > (only for Type: Input)
@@ -37,3 +37,8 @@ The syntax of the comment you add is simple
  > * [BoolVector](https://github.com/RivinHD/ScriptToButton/wiki/BoolVector)
  > * [List](https://github.com/RivinHD/ScriptToButton/wiki/List)
  > * [Object](https://github.com/RivinHD/ScriptToButton/wiki/Object)
+
+> # [Sort]
+> (only for Type: Input)
+ > [column, row]
+ > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sorting) for further instruction
