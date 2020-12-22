@@ -39,6 +39,6 @@ The syntax of the comment you add is simple
  > * [Object](https://github.com/RivinHD/ScriptToButton/wiki/Object)
 
 > # [Sort]
-> (only for Type: Input)
- > [column, row]
+> (only for Type: Input)<br>
+ > [column, row]<br>
  > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sort) for further instruction
