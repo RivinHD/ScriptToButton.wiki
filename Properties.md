@@ -1,6 +1,6 @@
 # Properties Syntax
 The syntax is simple, write over the variable you want to add a new comment with the syntax:
-<br><br>  **#STB-Input-{Space}-{Datatype}**
+<br><br>  **#STB-Input-{Space}-{Datatype}[-{Sort}]**
  <br>
  >  ## #STB
  > Symbolizes the Add-on name **S**ctip **T**o **B**utton.
