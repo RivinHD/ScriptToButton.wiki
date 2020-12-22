@@ -30,7 +30,7 @@ The syntax is simple, write over the variable you want to add a new comment with
 > # [Sort]
 > (only for Type: Input)<br>
  > [column, row]<br>
- > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sorting) for further instruction
+ > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sort) for further instruction
 
  > ## Examples
  > ```python
