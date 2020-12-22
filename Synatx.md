@@ -41,4 +41,4 @@ The syntax of the comment you add is simple
 > # [Sort]
 > (only for Type: Input)
  > [column, row]
- > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sorting) for further instruction
+ > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sort) for further instruction
