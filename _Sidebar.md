@@ -12,4 +12,4 @@
     * [BoolVector](https://github.com/RivinHD/ScriptToButton/wiki/BoolVector)
     * [List](https://github.com/RivinHD/ScriptToButton/wiki/List)
     * [Object](https://github.com/RivinHD/ScriptToButton/wiki/Object)
-  * [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sorting)
+  * [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sort)
