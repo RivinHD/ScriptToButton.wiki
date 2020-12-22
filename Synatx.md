@@ -1,5 +1,5 @@
 The syntax of the comment you add is simple
-<br><br> #STB - {Type} - {Space} [- {Datatype} ]
+<br><br> #STB - {Type} - {Space} [- {Datatype} - {Sort}]
 > # Type
 > * [Area](https://github.com/RivinHD/ScriptToButton/wiki/Areas)
 > * [Input](https://github.com/RivinHD/ScriptToButton/wiki/Properties)
