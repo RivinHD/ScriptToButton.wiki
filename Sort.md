@@ -1,4 +1,4 @@
-# Sorting
+# Sort Properties
 The sorting of properties is optional and divided into two parts, which are column and row.<br>
 `#STB-Input-{Space}-{Datatype}-[column, row]`<br>
 If nothing is defined as sorting for a property, because it is optional, it will be drawn with internal sorting after the sorted properties.
