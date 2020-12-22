@@ -27,6 +27,11 @@ The syntax is simple, write over the variable you want to add a new comment with
  > * [List](https://github.com/RivinHD/ScriptToButton/wiki/List)
  > * [Object](https://github.com/RivinHD/ScriptToButton/wiki/Object)
 
+> # [Sort]
+> (only for Type: Input)<br>
+ > [column, row]<br>
+ > See [Sort Properties](https://github.com/RivinHD/ScriptToButton/wiki/Sorting) for further instruction
+
  > ## Examples
  > ```python
 > #STB-Input-Panel-String
