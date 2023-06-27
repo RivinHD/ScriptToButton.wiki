@@ -3,11 +3,11 @@ The sorting of properties is optional and divided into two parts, which are colu
 `#STB-Input-{Space}-{Datatype}-[column, row]`<br>
 If nothing is defined as sorting for a property, because it is optional, it will be drawn with internal sorting after the sorted properties.
 The column and the row must be in a **range from 0 to infinite**. If that's not the case, they will be drawn with internal sorting after the sorted properties.
-> ## Column
-> The column identifies where to draw the property vertical and must be written as an integer. It is used internally like an index for an array. If a column start with a high number than 0 the column will be filled up with empty spaces.
+## Column
+The column identifies where to draw the property vertical and must be written as an integer. It is used internally like an index for an array. If a column start with a high number than 0 the column will be filled up with empty spaces.
 
-> ## Row
-> The row is optional and is more complex than the column. It can be written with 1 number as index like the column but can be written as float. If a row start with a high number than 0, the left side will be filled up with an empty space that get scaled with the float of the row. The row can also take two numbers by separate the two numbers with a `/`. The left number works as the index like before the right number will be used to fill up the right side, which works in the same way.
+## Row
+The row is optional and is more complex than the column. It can be written with 1 number as index like the column but can be written as float. If a row start with a high number than 0, the left side will be filled up with an empty space that get scaled with the float of the row. The row can also take two numbers by separate the two numbers with a `/`. The left number works as the index like before the right number will be used to fill up the right side, which works in the same way.
 ## Examples
 
 ![1 column space above property Int](https://user-images.githubusercontent.com/58261670/102902312-1fc51380-446f-11eb-88d9-3757c65417c3.PNG)
