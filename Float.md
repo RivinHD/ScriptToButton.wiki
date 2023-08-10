@@ -4,13 +4,13 @@ The Float Property is a float variable. You can add a float variable to the Prop
 # Example
 This Property is only displayed in the Panel.
 ```python
- #STB-Input-Panel-Float
- MyFloat = 10.0
+#STB-Input-Panel-Float
+MyFloat = 10.0
 ```
 ***
 
 This Property is displayed in the Panel and also in the Dialog.
 ```python
- #STB-Input-Panel-Float /// #STB-Input-Dialog-Float
- MyFloat = 8.0
+#STB-Input-Panel-Float /// #STB-Input-Dialog-Float
+MyFloat = 8.0
 ```
