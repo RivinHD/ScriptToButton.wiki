@@ -11,19 +11,19 @@ The Enum is very special.
 # Example
 This Property is only displayed in the Panel.
 ```python
- #STB-Input-Panel-Enum
- MyEnum = ["dog",["cat", "bird", "dog", "sheep"]]
+#STB-Input-Panel-Enum
+MyEnum = ["dog",["cat", "bird", "dog", "sheep"]]
 ```
 ***
 
 This Property is displayed in the Panel and also in the Dialog.
 ```python
- #STB-Input-Panel-Enum /// #STB-Input-Dialog-Enum
- MyEnum = ("dog",("cat", "bird", "dog", "sheep"))
+#STB-Input-Panel-Enum /// #STB-Input-Dialog-Enum
+MyEnum = ("dog",("cat", "bird", "dog", "sheep"))
 ```
 ***
 This Property is only displayed in the Dialog.
 ```python
- #STB-Input-Dialog-Enum
- MyEnum = ("dog",["cat", "bird", "dog", "sheep"])
+#STB-Input-Dialog-Enum
+MyEnum = ("dog",["cat", "bird", "dog", "sheep"])
 ```
