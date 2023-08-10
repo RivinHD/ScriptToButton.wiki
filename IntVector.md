@@ -7,13 +7,13 @@ The length of the list or tuple must be in range of 1 to 32
 # Example
 This Property is only displayed in the Panel.
 ```python
- #STB-Input-Panel-IntVector
- MyIntVector = [10,3,5]
+#STB-Input-Panel-IntVector
+MyIntVector = [10,3,5]
 ```
 ***
 
 This Property is displayed in the Panel and also in the Dialog.
 ```python
- #STB-Input-Panel-IntVector /// #STB-Input-Dialog-IntVector
- MyIntVector = (10,3,5,2,3)
+#STB-Input-Panel-IntVector /// #STB-Input-Dialog-IntVector
+MyIntVector = (10,3,5,2,3)
 ```
