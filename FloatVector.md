@@ -7,13 +7,13 @@ The length of the list or tuple must be in range of 1 to 32
 # Example
 This Property is only displayed in the Panel.
 ```python
- #STB-Input-Panel-FloatVector
- MyFloatVector = [10.0,3.0,5.0]
+#STB-Input-Panel-FloatVector
+MyFloatVector = [10.0,3.0,5.0]
 ```
 ***
 
 This Property is displayed in the Panel and also in the Dialog.
 ```python
- #STB-Input-Panel-FloatVector /// #STB-Input-Dialog-FloatVector
- MyFloatVector = (10.0,3.0,5.0,2.0,3.0)
+#STB-Input-Panel-FloatVector /// #STB-Input-Dialog-FloatVector
+MyFloatVector = (10.0,3.0,5.0,2.0,3.0)
 ```
