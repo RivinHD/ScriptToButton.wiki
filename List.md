@@ -5,13 +5,13 @@ The List Property is a list variable. You can add a list variable to the Propert
 # Example
 This Property is only displayed in the Panel.
 ```python
- #STB-Input-Panel-List
- MyList = [11.0, True, [True, False]]
+#STB-Input-Panel-List
+MyList = [11.0, True, [True, False]]
 ```
 ***
 
 This Property is displayed in the Panel and also in the Dialog.
 ```python
- #STB-Input-Panel-List /// #STB-Input-Dialog-List
- MyList = [3,5,['dog',('dog', 'cat', 'rat', 'sheep')], True, 10.0]
+#STB-Input-Panel-List /// #STB-Input-Dialog-List
+MyList = [3,5,['dog',('dog', 'cat', 'rat', 'sheep')], True, 10.0]
 ```
