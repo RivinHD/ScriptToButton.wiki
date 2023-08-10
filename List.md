@@ -1,7 +1,7 @@
 The List Property is a list variable. You can add a list variable to the Properties by writing a new comment over the variable with the syntax:
 <br><br> #STB-Input-{Space}-List
-<br><br> The List Property is property which can handle all listed properties except the Object Property in a list.
-<br> The maximal dimension size is 2D. If an element of the list is not manageable the element is displayed as a String Property.
+<br><br> The List Property is a property which can handle all listed properties except the Object Property in a list.
+<br> The maximal dimension size is 2D. If an element of the list is not manageable, the element is displayed as a String Property.
 # Example
 This Property is only displayed in the Panel.
 ```python
