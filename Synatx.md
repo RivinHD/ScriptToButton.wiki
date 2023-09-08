@@ -3,6 +3,7 @@ The syntax of the comment you add is simple
 # Type
 * [Area](https://github.com/RivinHD/ScriptToButton/wiki/Areas)
 * [Input](https://github.com/RivinHD/ScriptToButton/wiki/Properties)
+* [Panel](https://github.com/RivinHD/ScriptToButton/wiki/Custom-Panels)
 
 # Space
 ## Type: Area
