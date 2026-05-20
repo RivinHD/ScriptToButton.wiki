@@ -1,6 +1,7 @@
 * [Home](https://github.com/RivinHD/ScriptToButton/wiki)
 * [Syntax](https://github.com/RivinHD/ScriptToButton/wiki/Synatx)
   * [Specify Areas](https://github.com/RivinHD/ScriptToButton/wiki/Areas)
+  * [Custom Tooltip](https://github.com/RivinHD/ScriptToButton/wiki/Custom-Tooltip)
   * [Custom Panels](https://github.com/RivinHD/ScriptToButton/wiki/Custom-Panels)
   * [Create Properties](https://github.com/RivinHD/ScriptToButton/wiki/Properties)
     * [String](https://github.com/RivinHD/ScriptToButton/wiki/String)
